@@ -23,7 +23,7 @@ notebooks/   ysa_aktarimli_ogrenme_tum_proje.ipynb — tüm iş akışı; bütü
 ```
 
 ## Çalıştırma (Google Colab)
-1. `notebooks/ysa_aktarimli_ogrenme_tum_proje.ipynb` dosyasını Colab'da açın.
+1. `notebooks/ysa_aktarimli_ogrenme.ipynb` dosyasını Colab'da açın.
 2. *Çalışma zamanı → Çalışma zamanı türünü değiştir → T4 GPU*.
 3. *Çalışma zamanı → Tümünü çalıştır*. Veri UCI'den otomatik indirilir; sonuçlar Drive'da `MyDrive/ysa_proje_final` klasörüne kaydedilir.
 
