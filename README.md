@@ -27,13 +27,13 @@ notebooks/   ysa_aktarimli_ogrenme_tum_proje.ipynb — tüm iş akışı; bütü
 2. *Çalışma zamanı → Çalışma zamanı türünü değiştir → T4 GPU*.
 3. *Çalışma zamanı → Tümünü çalıştır*. Veri UCI'den otomatik indirilir; sonuçlar Drive'da `MyDrive/ysa_proje_final` klasörüne kaydedilir.
 
-| Not defteri bölümü | İçerik | Rapor |
+| Not defteri bölümü | İçerik |
 |---|---|---|
-| 0–3 | Kurulum, veri indirme ve örnekleme, eğitim–test bölmesi, veri kalitesi denetimi | 1.2–1.3 |
-| 4–6 | Ortak model/eğitim fonksiyonları, karışıklık matrisi, kaynak-only matrisi ve MMD | 1.3, 2 |
+| 0–3 | Kurulum, veri indirme ve örnekleme, eğitim–test bölmesi, veri kalitesi denetimi |
+| 4–6 | Ortak model/eğitim fonksiyonları, karışıklık matrisi, kaynak-only matrisi ve MMD |
 | 7 | Temel model (az etiketle sıfırdan eğitim) | 3 |
-| 8–10 | DANN ve karşılaştırılan yöntemler, λ duyarlılığı, 42 çift taraması | 4–5 |
-| 11–12 | t-SNE, katman ve sınıf hizalama analizi, özet | 6–7 |
+| 8–10 | DANN ve karşılaştırılan yöntemler, λ duyarlılığı, 42 çift taraması |
+| 11–12 | t-SNE, katman ve sınıf hizalama analizi, özet |
 
 ## Veri seti
 N-BaIoT — Meidan vd. (2018), UCI Machine Learning Repository, CC BY 4.0:
