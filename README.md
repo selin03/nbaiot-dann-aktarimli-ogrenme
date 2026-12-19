@@ -1,8 +1,5 @@
 # Yeni IoT Cihazlarında Etiketsiz Botnet Tespiti: N-BaIoT Üzerinde DANN ile Cihazlar Arası Aktarım
 
-**Ders:** Mühendislikte Yapay Sinir Ağları İleri Uygulamaları — Aktarımlı Öğrenme Proje Ödevi (2026-2027 Güz)
-**Öğrenci:** Selinnur Erdek (26502405030) — Sakarya Uygulamalı Bilimler Üniversitesi, Bilgisayar Mühendisliği
-**Öğretim Üyesi:** Dr. Öğr. Üyesi Muhammed Ali Nur Öz
 
 ## Problem
 Ağa yeni bir IoT cihazı eklendiğinde o cihaz için etiketli saldırı verisi yoktur ve başka cihazlarda eğitilen modeller cihazlar arası trafik farkı (alan kayması) nedeniyle başarım kaybeder. Bu projede bir cihazda (kaynak) öğrenilen botnet bilgisinin yeni bir cihaza (hedef) **önceden eğitilmiş ağırlık kullanmadan**, alan-çekişmeli sinir ağı (**DANN**, Ganin & Lempitsky) ile aktarılması incelenmiştir.
