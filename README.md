@@ -28,10 +28,10 @@ notebooks/   ysa_aktarimli_ogrenme_tum_proje.ipynb — tüm iş akışı; bütü
 3. *Çalışma zamanı → Tümünü çalıştır*. Veri UCI'den otomatik indirilir; sonuçlar Drive'da `MyDrive/ysa_proje_final` klasörüne kaydedilir.
 
 | Not defteri bölümü | İçerik |
-|---|---|---|
+|---|---|
 | 0–3 | Kurulum, veri indirme ve örnekleme, eğitim–test bölmesi, veri kalitesi denetimi |
 | 4–6 | Ortak model/eğitim fonksiyonları, karışıklık matrisi, kaynak-only matrisi ve MMD |
-| 7 | Temel model (az etiketle sıfırdan eğitim) | 3 |
+| 7 | Temel model (az etiketle sıfırdan eğitim) |
 | 8–10 | DANN ve karşılaştırılan yöntemler, λ duyarlılığı, 42 çift taraması |
 | 11–12 | t-SNE, katman ve sınıf hizalama analizi, özet |
 
